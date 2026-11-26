@@ -14,19 +14,19 @@
 
 ## 1. Executive Summary & Dual-Engine Product Vision
 
-**CryptoIntel-Engine** is an institutional-grade, anti-FOMO decision support platform designed to prevent crypto investors from buying cycle tops and panic-selling bottoms. Operating as an **Independent Investment Committee** and **Socratic Devil's Advocate**, the platform features two distinct specialized operational modes:
+**CryptoIntel-Engine** is an anti-FOMO quantitative decision support platform designed to prevent crypto investors from buying cycle tops and panic-selling bottoms. Operating as an **Independent Investment Committee** and **Socratic Devil's Advocate**, the platform combines deterministic market math with a multi-agent LangGraph auditing workflow across two specialized modes:
 
-### 🌟 Mode Spot (Long-Term Investment & Smart Accumulation)
-- **Cycle Top & Bottom Identification**: Leverages quantitative on-chain metrics: MVRV Z-Score, Realized Price, 200-Week Moving Average, Mayer Multiple, and Pi Cycle.
-- **Algorithmic Accumulation & Take-Profit Zones**: Programmatically derives mathematically grounded DCA Buy Zones and Take-Profit Tariffs instead of emotional guessing.
-- **Supply Dilution & Institutional Flows**: Real-time tracking of Token Unlock Vesting cliffs (DeFiLlama/TokenUnlocks) and Spot Bitcoin/ETH ETF net flows (BlackRock, Fidelity).
+### Mode Spot (Long-Term Investment & Smart Accumulation)
+- **Cycle Top & Bottom Identification:** Leverages quantitative on-chain metrics including MVRV Z-Score, Realized Price, 200-Week Moving Average, Mayer Multiple, and Pi Cycle.
+- **Algorithmic Accumulation & Take-Profit Zones:** Programmatically derives mathematically grounded DCA Buy Zones and Take-Profit targets instead of emotional guesswork.
+- **Supply Dilution & Institutional Flows:** Real-time tracking of Token Unlock vesting cliffs (DeFiLlama/TokenUnlocks) and Spot Bitcoin/ETH ETF net flows.
 
-### ⚡ Mode Futures (Short-Term Leverage & Squeeze Defense)
-- **Real-Time Derivatives Health**: Tracks 8h Funding Rate APR, Open Interest (OI) Divergence, and Liquidation Squeeze Heatmaps.
-- **High-Velocity Liquidity Tracing**: Alerts on CEX Inflow/Outflow spikes, Tether Treasury "Fresh Cash" Minting, and Orderbook Depth Imbalances to prevent stop-loss hunting.
+### Mode Futures (Short-Term Leverage & Squeeze Defense)
+- **Real-Time Derivatives Health:** Tracks 8h Funding Rate APR, Open Interest (OI) Divergence, and Liquidation Squeeze Heatmaps.
+- **High-Velocity Liquidity Tracing:** Alerts on CEX Inflow/Outflow spikes, Tether Treasury minting, and Orderbook Depth Imbalances to help avoid stop-loss hunting.
 
-### 🛡️ Socratic Devil's Advocate (Anti-FOMO Inquisitor)
-- Before entering any spot accumulation tranche or leveraged swing position, an automated multi-agent council interrogates the investor with **3 Fatal Socratic Questions**, calculates the **FOMO Index**, and identifies the **Worst-Case Invalidation Price**.
+### Socratic Devil's Advocate (Anti-FOMO Gate)
+- Before entering any spot accumulation tranche or leveraged swing position, an automated multi-agent council interrogates the thesis with **3 Fatal Socratic Questions**, calculates a **FOMO Index**, and identifies the **Worst-Case Invalidation Price**.
 
 ---
 
@@ -97,11 +97,11 @@ flowchart TD
 
 ## 4. Performance Targets & SLAs
 
-- **Deterministic Quant Engine**: Latency $< \mathbf{500\text{ms}}$ (0.5s).
-- **Multi-Agent LangGraph Workflow**:
+- **Deterministic Quant Engine:** Latency $< \mathbf{500\text{ms}}$ (0.5s).
+- **Multi-Agent LangGraph Workflow:**
   - Cold Request: $< \mathbf{6.0\text{s}}$ for complete multi-agent committee critique.
   - Cached Request (Redis Semantic Cache): $< \mathbf{200\text{ms}}$ (0.2s).
-- **DeepEval Faithfulness Benchmark**: $\ge \mathbf{0.95}$ (automated CI/CD regression testing across 10 historical Golden Cases).
+- **DeepEval Faithfulness Benchmark:** $\ge \mathbf{0.95}$ (automated CI/CD regression testing across 10 historical Golden Cases).
 
 ---
 
@@ -109,8 +109,8 @@ flowchart TD
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/CryptoIntel/CryptoIntel-Engine.git
-cd CryptoIntel-Engine
+git clone https://github.com/ThanhTan2k6/Crypto-Engine.git
+cd Crypto-Engine
 
 # 2. Configure Environment
 cp .env.example .env
@@ -127,3 +127,9 @@ make docker-up
 ```
 
 Access the Streamlit Dashboard at `http://localhost:8501`, FastAPI Docs at `http://localhost:8000/docs`, and message your Telegram Bot with `/audit BTC`.
+
+---
+
+## 6. Author
+
+- **Author:** Thanh Tan ([@ThanhTan2k6](https://github.com/ThanhTan2k6)) — *AI Agents & Quantitative FinTech Engineer*
